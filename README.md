@@ -1,4 +1,4 @@
-# memex-md
+# light-era
 
 > **One person plans. The team executes. Everyone learns. All in git.**
 
